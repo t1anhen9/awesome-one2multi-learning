@@ -8,6 +8,7 @@ A curated collection of papers on **one2multi learning**.
 
 Heng Tian, Dequan Gong, Tingyi Chen, Shaobo Ma, Su Liu, Fubo Zhang
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35696-b31b1b.svg)](https://arxiv.org/abs/2611.35696)
 [![Code](https://img.shields.io/badge/Code-GitHub-181717?logo=github)](https://github.com/t1anhen9/one2multi-learning)
 [![Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E?logo=huggingface)](https://huggingface.co/datasets/hengtian/one2multi-training)
 
